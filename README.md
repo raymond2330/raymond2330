@@ -1,7 +1,6 @@
-# 🌟 Welcome to My GitHub Profile! 🌟
+# Welcome to My GitHub Profile!
 
-Hi there! 👋 I'm Raymond, a Computer Science student dedicated to building cool and impactful projects. 🚀
-
+Busy doing sidequest and random shtss
 
 ---
 
